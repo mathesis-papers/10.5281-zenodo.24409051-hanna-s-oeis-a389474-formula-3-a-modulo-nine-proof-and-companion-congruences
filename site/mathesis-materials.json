@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "h3894-composition-congruences",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/h3894-composition-congruences",
-  "site_url": "https://papers.trureturing.org/h3894-composition-congruences/",
   "doi": "10.5281/zenodo.24409052",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/h3894-composition-congruences",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/h3894-composition-congruences/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "h3894-composition-congruences"
 }
